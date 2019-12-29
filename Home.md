@@ -9,3 +9,4 @@ This wiki contains additional documentation for the [Other Video Transcoding](ht
 * [Target video bitrates](https://github.com/donmelton/other_video_transcoding/wiki/Targets)
 * [Understanding ratecontrol](https://github.com/donmelton/other_video_transcoding/wiki/Ratecontrol)
 * [Configuring audio](https://github.com/donmelton/other_video_transcoding/wiki/Audio)
+* [Batch processing](https://github.com/donmelton/other_video_transcoding/wiki/Batching)

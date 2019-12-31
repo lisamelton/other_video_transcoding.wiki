@@ -36,7 +36,7 @@ C:\Rips\Yet Another Movie.mkv
 
 The path is first deleted from the `queue.txt` file and then passed as an argument to the `other-transcode` tool after any other arguments to the script itself.
 
-This means calling the script to transcode each item in the list with custom options, like HEVC video and Dolby Digital Plus audio, is as simple as:
+This means calling the script to transcode each item in the list with custom options, like [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) video and [Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio, is as simple as:
 
 ```
 .\batch.rb --hevc --eac3

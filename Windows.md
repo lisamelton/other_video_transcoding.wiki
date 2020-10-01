@@ -10,7 +10,7 @@ On Window 10:
 
 1.  Download a statically linked, stable version of FFmpeg here:
 
-    https://ffmpeg.zeranoe.com/builds/
+    https://ffmpeg.org/download.html
 
     Do _not_ download a "shared" version. The static version will include both the `ffprobe.exe` and `ffmpeg.exe` programs within a single `.zip` file.
 

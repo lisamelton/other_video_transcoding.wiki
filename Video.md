@@ -44,5 +44,3 @@ Option | Purpose
 ## Decoder options
 
 By default, hardware video decoding is only leveraged to accelerate the processing of input video formats like [VC-1](https://en.wikipedia.org/wiki/VC-1). Use the `--decode all` option and argument to process all video input formats. However, be aware that using `--decode all` may actually slow things down, depending on the format and the hardware available.
-
-If a Nvidia video card is available then using the `--cuvid` option will try to use that card to accelerate decoding. Again, be aware that using `--cuvid` may actually slow things down for some inputs.

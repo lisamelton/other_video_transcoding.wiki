@@ -14,7 +14,7 @@ Providing your hardware supports it, you can select HEVC format with the `--hevc
 
     other-transcode --hevc C:\Rips\Movie.mkv
 
-Using the `--hevc` option with the [Nvidia NVENC](https://en.wikipedia.org/wiki/Nvidia_NVENC), [Intel Quick Sync Video](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video) or [`x265`](https://en.wikipedia.org/wiki/X265) encoders will automatically select 10-bit output and lower target bitrates by 25%.
+Using the `--hevc` option with the [Nvidia NVENC](https://en.wikipedia.org/wiki/Nvidia_NVENC), [Intel Quick Sync Video](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video) or [`x265`](https://en.wikipedia.org/wiki/X265) encoders will automatically select 10-bit output.
 
 The 10-bit HEVC format is superior in quality to H.264 because it significantly reduces the risk of [color banding](https://en.wikipedia.org/wiki/Colour_banding).
 

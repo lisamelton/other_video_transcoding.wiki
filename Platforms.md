@@ -25,7 +25,7 @@ And like this for Intel Quick Sync Video:
 
     other-transcode --qsv --hevc C:\Rips\Movie.mkv
 
-Using the `--hevc` option with either of these encoders will automatically select 10-bit output and lower target bitrates by 25%.
+Using the `--hevc` option with either of these encoders will automatically select 10-bit output.
 
 HEVC encoding will be slower than using the default [H.264](https://en.wikipedia.org/wiki/Advanced_Video_Coding) format, but 10-bit HEVC is superior in quality because it significantly reduces the risk of [color banding](https://en.wikipedia.org/wiki/Colour_banding).
 

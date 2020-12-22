@@ -37,8 +37,6 @@ The Linux platform also restricts tuning the quality of Intel encoders by requir
 
 [Apple VideoToolbox](https://developer.apple.com/documentation/videotoolbox) is the only hardware video encoder available on macOS. And although it can produce good quality, it's not possible to further improve that quality via tuning.
 
-Because Apple VideoToolbox requires 10-bit input to produce 10-bit output, it's not possible to transcode Blu-ray Disc and DVD video input to 10-bit HEVC format using it.
-
 Hardware decoding to speed the processing of input video formats like [VC-1](https://en.wikipedia.org/wiki/VC-1) is also not possible using Apple VideoToolbox.
 
 * * *

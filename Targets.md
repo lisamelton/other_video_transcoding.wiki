@@ -1,8 +1,8 @@
 # Target video bitrates
 
-The `other-transcode` tool targets a specific video bitrate, rather than a fixed quality level, using an average bitrate (ABR) ratecontrol system. That target is selected automatically based upon the resolution of the input video and any scaling applied to the output. When 10-bit [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) encoding is used, all resolution-specific default targets are lowered by 25%:
+The `other-transcode` tool targets a specific video bitrate, rather than a fixed quality level, using an average bitrate (ABR) ratecontrol system. That target is selected automatically based upon the resolution of the input video and any scaling applied to the output. When [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) encoding is used, all resolution-specific default targets are lowered by 25%:
 
-Input resolution | Target video bitrate | 10-bit HEVC target
+Input resolution | Target video bitrate | HEVC target
 --- | --- | ---
 1080p (Blu-ray video) | 8000 Kbps | 6000 Kbps
 720p | 4000 Kbps | 3000 Kbps

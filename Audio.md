@@ -56,4 +56,10 @@ Mono | 128 Kbps
 
 Use the `--surround-bitrate` and `--stereo-bitrate` options to change these defaults. The mono bitrate is always half that of the stereo bitrate.
 
-[Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio encoding for surround tracks is available via the `--eac3` option.
+[Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio encoding for all tracks is available via the `--eac3` option which lowers the default bitrates:
+
+Channels | DD+ (E-AC-3) bitrate
+--- | ---
+Surround | 384 Kbps
+Stereo | 192 Kbps
+Mono | 96 Kbps

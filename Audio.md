@@ -44,22 +44,8 @@ However, if the main audio track is already in stereo format, it won't be duplic
 
 ## Format
 
-The default audio output formats are [AC-3](https://en.wikipedia.org/wiki/Dolby_Digital) for surround tracks and [AAC](https://en.wikipedia.org/wiki/Advanced_Audio_Coding) for stereo and mono tracks.
+The default audio output formats are [AC-3](https://en.wikipedia.org/wiki/Dolby_Digital) for surround tracks and [AAC](https://en.wikipedia.org/wiki/Advanced_Audio_Coding) for stereo and mono tracks. Use the `--surround-bitrate` and `--stereo-bitrate` options to change transcoding bitrates.
 
-If the input track is already in AC-3 or non-surround AAC format, then it's copied rather than transcoded to the output provided its bitrate is below the default targets for surround, stereo or mono tracks:
+If the input track is already in AC-3 or non-surround AAC format, then it's usually copied rather than transcoded to the output.
 
-Channels | Default bitrate
---- | ---
-Surround | 640 Kbps
-Stereo | 256 Kbps
-Mono | 128 Kbps
-
-Use the `--surround-bitrate` and `--stereo-bitrate` options to change these defaults. The mono bitrate is always half that of the stereo bitrate.
-
-[Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio encoding for all tracks is available via the `--eac3` option which lowers the default bitrates:
-
-Channels | DD+ (E-AC-3) bitrate
---- | ---
-Surround | 384 Kbps
-Stereo | 192 Kbps
-Mono | 96 Kbps
+[Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio encoding for all tracks is available via the `--eac3` option.

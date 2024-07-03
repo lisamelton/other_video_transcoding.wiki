@@ -2,7 +2,7 @@
 
 _Avoid installing within [virtual machines](https://en.wikipedia.org/wiki/Virtual_machine) such as the [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) since access to hardware video encoders may not be allowed, severely impacting performance._
 
-See the "Installation" section of the "[README](https://github.com/donmelton/other_video_transcoding/blob/master/README.md)" document for installing Ruby and the `other_video_transcoding` Gem.
+See the "Installation" section of the "[README](https://github.com/lisamelton/other_video_transcoding/blob/master/README.md)" document for installing Ruby and the `other_video_transcoding` Gem.
 
 The `ffprobe.exe`, `ffmpeg.exe`, `mkvpropedit.exe` and `mpv.exe` programs must be installed manually on Windows if a package manager is not available.
 

@@ -1,6 +1,6 @@
 # Batch processing
 
-Although the `other-transcode` tool can accept multiple inputs, batch processing is still best handled by a separate script because that allows pausing the process or changing those inputs while the script is executing.
+Although the `other-transcode.rb` tool can accept multiple inputs, batch processing is still best handled by a separate script because that allows pausing the process or changing those inputs while the script is executing.
 
 The following Ruby script does just that and should work on Windows, Linux and macOS. Just copy the text below and save it to a file named `batch.rb`:
 
@@ -22,7 +22,7 @@ while true
   queue.print content.sub(/^.*\R/, '')
   queue.close
 
-  break unless system('other-transcode', *ARGV, input)
+  break unless system('other-transcode.rb', *ARGV, input)
 end
 ```
 
@@ -34,7 +34,7 @@ C:\Rips\Another Movie.mkv
 C:\Rips\Yet Another Movie.mkv
 ```
 
-The path is first deleted from the `queue.txt` file and then passed as an argument to the `other-transcode` tool after any other arguments to the script itself.
+The path is first deleted from the `queue.txt` file and then passed as an argument to the `other-transcode.rb` tool after any other arguments to the script itself.
 
 This means calling the script to transcode each item in the list with custom options, like [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) video and [Dolby Digital Plus](https://en.wikipedia.org/wiki/Dolby_Digital_Plus) (Enhanced AC-3) audio, is as simple as:
 

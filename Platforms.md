@@ -1,12 +1,12 @@
 # Platform recommendations and caveats
 
-The `other-transcode` tool works on Windows, Linux and macOS with a variety of hardware video encoders. However, not all operating system and hardware platforms are created equal.
+The `other-transcode.rb` tool works on Windows, Linux and macOS with a variety of hardware video encoders. However, not all operating system and hardware platforms are created equal.
 
 Testing has shown that the [Nvidia NVENC](https://en.wikipedia.org/wiki/Nvidia_NVENC) video encoder produces the best quality at the fastest speeds.
 
 ## Recommendations
 
-The recommended configuration when using `other-transcode` is:
+The recommended configuration when using `other-transcode.rb` is:
 
 * Windows
 * Nvidia video card (GeForce GTX 1050 or better<sup>1</sup>)
@@ -19,11 +19,11 @@ If a Nvidia video card is not available then using the [Intel Quick Sync Video](
 
 With those configurations, transcoding to 10-bit [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) format is possible like this for Nvidia NVENC:
 
-    other-transcode --nvenc --hevc C:\Rips\Movie.mkv
+    other-transcode.rb --nvenc --hevc C:\Rips\Movie.mkv
 
 And like this for Intel Quick Sync Video:
 
-    other-transcode --qsv --hevc C:\Rips\Movie.mkv
+    other-transcode.rb --qsv --hevc C:\Rips\Movie.mkv
 
 Using the `--hevc` option with either of these encoders will automatically select 10-bit output.
 
